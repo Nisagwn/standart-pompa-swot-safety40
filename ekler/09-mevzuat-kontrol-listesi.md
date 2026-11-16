@@ -35,7 +35,8 @@ Kaynaklar: [McCann FitzGerald](https://www.mccannfitzgerald.com/knowledge/data-p
 - [ ] Güvenlik güncellemelerinin destek süresi boyunca sağlanması; destek süresinin ilan edilmesi
 - [ ] SBOM'un hazırlanması ve güncel tutulması
 - [ ] Koordineli açık bildirim politikası ve iletişim noktası
-- [ ] 24 saat erken uyarı / 72 saat bildirim / 14 gün son rapor süreci (Lab 6)
+- [ ] Farkındalıktan itibaren 24 saatte erken uyarı ve 72 saatte bildirim süreci (Lab 6)
+- [ ] Aktif istismar edilen zafiyette son rapor, düzeltici veya telafi edici önlem hazır olduktan sonra en geç 14 gün; ciddi olayda 72 saatlik bildirimin sunulmasından itibaren bir ay içindedir. [Avrupa Komisyonu](https://digital-strategy.ec.europa.eu/en/policies/cra-reporting)
 
 ## 3 · AB Makine Tüzüğü 2023/1230 — yangın pompa seti için
 

@@ -12,7 +12,7 @@ Standart Pompa'nın yangın pompa seti, panosunda zaten ürettiği veriyi kullan
 2. **Sahadaki eski setlere sonradan takma kiti** — her kurulu set hem kit satışı hem abone adayı. Yeni pompa satmadan büyüme.
 3. **Aynı platformun hidroforlara ve diğer makinelere yayılması** — hidrofor neredeyse her binada var; aynı kutu ve bulut, çok daha büyük bir tabanı aboneliğe bağlar.
 
-- **Neden Standart Pompa kazanır:** NFPA 20, UL ve FM belgeleri + 114 servis noktası + hazır bakım paketi. Yabancı rakiplerin (Armstrong, Peerless) izleme ürünü var ama Türkiye'de servis ağı yok; yerli rakiplerin servis ağı olabilir ama izleme ürünü bulunamadı.
+- **Neden Standart Pompa kazanır:** NFPA 20, UL ve FM belgeleri + 114 servis noktası + hazır bakım paketi. Yabancı rakiplerin (Armstrong, Peerless) izleme ürünleri var; Türkiye servis kapsamları ve yerli rakiplerin yangın pompasına özel izleme ürünleri kamuya açık kaynaklarda doğrulanamadı.
 - **Neden şimdi:** CRA bildirim yükümlülüğü başladı (11 Eylül 2026), AB Makine Tüzüğü 20 Ocak 2027'de geliyor. Erken hazırlanan firma uyumu satış argümanına çevirir; geç kalan AB'de müşteri kaybeder.
 - **En büyük risk:** Bağlantı yanlış tasarlanırsa hayat kurtaran pompa saldırıya açılır. Çözüm aynı zamanda pazarlama mesajıdır: "izler, asla kontrol etmez".
 - **İlk adım:** 5 sahalık pilot ve 90 günlük plan; büyük yatırım kararı pilot sonucuna bağlı.
@@ -72,10 +72,10 @@ Firmanın gücü belgeli üründen, yaygın servis ağından ve panoda hazır be
 Zayıf yönlerin çoğu ürünün mekaniğinden değil, verinin panoda kalmasından ve siber güvenlik kanıtlarının eksikliğinden geliyor.
 
 1. **Veri panoda kalıyor.** Sinyaller sadece ışık ve kuru kontak olarak veriliyor. Bina sahibi ya da firma pompanın durumunu uzaktan göremiyor.
-2. **Test kaydı yok.** Haftalık otomatik testin sonucu kaydedilmiyor; kataloğa göre test sırasında yangın görevlisinin orada olması gerekiyor. Pompa test edilmese bile bunu kimse fark etmeyebilir.
+2. **Test kayıtları doğrulanamadı.** Haftalık otomatik testlerin sahada nasıl kaydedildiği kamuya açık kaynaklarda doğrulanamadı; firmadan kayıt örnekleri istenmeli. Katalog, test sırasında yangın görevlisinin orada bulunmasını istiyor. Önerilen ürün kayıtların izlenebilirliğini geliştirmeyi amaçlar.
 3. **Bakım elle ve takvime bağlı.** S Plus yılda 3–4 ziyaretle yürüyor, arıza telefonla bildiriliyor. Arıza iki ziyaret arasında oluşursa yangına kadar fark edilmeyebilir.
-4. **Siber güvenlik kanıtları büyük ihtimalle yok.** Pano yazılımlarının bileşen listesi (SBOM), açık kayıtları, uzaktan erişim prosedürü ve kullanıcı/rol matrisi kamuya açık kaynaklarda görünmüyor. Firmaya sorulmalı.
-5. **Dijital ürün deneyimi sınırlı.** Firmanın enerji sitesi 2015–2016'dan kalma; yangın pompalarında bağlantılı bir ürün yok. Yazılım geliştirme ve bulut işletme ekibi ayrıca kurulmalı ya da dışarıdan alınmalı.
+4. **Siber güvenlik kanıtları doğrulanamadı.** Pano yazılımlarının bileşen listesi (SBOM), açık kayıtları, uzaktan erişim prosedürü ve kullanıcı/rol matrisi kamuya açık kaynaklarda görünmüyor. Firmaya sorulmalı.
+5. **Dijital ürün kapasitesi teyit edilmeli.** Yangın pompalarına özel bağlantılı ürün ve mevcut yazılım/bulut ekibi kamuya açık kaynaklarda doğrulanamadı. Ek yatırım veya dış kaynak ihtiyacı firma görüşmesiyle belirlenmeli.
 6. **Dijital vitrin zayıf.** Ürün detay sayfaları dinamik yükleniyor ve dışarıdan okunamıyor; yangın sistemleri kataloğunun yazıları görsel olarak basılmış, aranamıyor.
 7. **Sahadaki eski panolar.** Sahada kurulu panolar muhtemelen bağlantı için tasarlanmadı. Bunlara kit eklemek her pano tipi için ayrı mühendislik ister.
 
@@ -102,7 +102,7 @@ En büyük fırsat, panodaki veriyi güvenli şekilde okuyup bakımı aboneliğe
 En ciddi tehdit, kötü tasarlanmış bir bağlantının hayat kurtaran bir makineyi saldırıya açması; ikincisi rakiplerin bu alana önce girmesi.
 
 1. **Siber saldırının fiziksel sonucu.** Pompa uzaktan kontrol edilebilir hale gelirse, saldırgan otomatik modu kapatabilir, basınç ayarlarını ya da test zamanlayıcısını değiştirebilir. Sonuç yangında su olmaması ve can kaybıdır. Bu yüzden izleme sisteminin pompayı kontrol etmemesi şart.
-2. **CRA yükümlülükleri.** Bağlantılı ürün AB'de satılırsa "dijital unsurlu ürün" kapsamına girebilir. 24 saat / 72 saat / 14 gün bildirim zinciri ve ceza tavanı (15 milyon € veya cironun %2,5'i) ciddi bir uyum yükü.
+2. **CRA yükümlülükleri.** Bağlantılı ürün AB'de satılırsa "dijital unsurlu ürün" kapsamına girebilir. Farkındalıktan itibaren 24 saat erken uyarı ve 72 saat bildirim; olay türüne göre değişen son rapor süreleri ve ceza tavanı (15 milyon € veya cironun %2,5'i) ciddi bir uyum yükü.
 3. **AB Makine Tüzüğü 2023/1230.** 20 Ocak 2027'den itibaren geçiş dönemi olmadan uygulanacak ve siber güvenliği CE'nin ön şartı yapıyor. Kanıt üretmek aylar sürer.
 4. **Yabancı rakipler.** Armstrong ve Peerless'in bulut tabanlı yangın pompası izleme ürünleri var. Wilo Türkiye'de UL/FM onaylı yangın pompası satıyor; uzaktan izleme ekleyip eklemediği doğrulanmadı.
 5. **Yerli rakipler.** Masdaf (Düzce'de 40.000 m² tesis, UL/FM/NFPA 20 belgeleri) ve Duyar Pompa (UL/FM süreci devam ediyor) aynı müşteriye satıyor. Biri bağlantılı ürünle önce çıkarsa fark kapanır.
@@ -115,7 +115,7 @@ En ciddi tehdit, kötü tasarlanmış bir bağlantının hayat kurtaran bir maki
 
 | | Olumlu | Olumsuz |
 | --- | --- | --- |
-| **İç** | **Güçlü yönler**<br>NFPA 20, UL ve FM uyumlu pompalar<br>114 servis, 100'e yakın bayi<br>Panoda alarm ve test sinyali hazır<br>İSO İkinci 500, AB'de projeler | **Zayıf yönler**<br>Veri panoda kalıyor, uzaktan görülmüyor<br>Haftalık test kayıt altına alınmıyor<br>Bakım ziyaret ve telefonla yürüyor<br>Siber güvenlik kanıtları (SBOM vb.) yok |
+| **İç** | **Güçlü yönler**<br>NFPA 20, UL ve FM uyumlu pompalar<br>114 servis, 100'e yakın bayi<br>Panoda alarm ve test sinyali hazır<br>İSO İkinci 500, AB'de projeler | **Zayıf yönler**<br>Uzaktan izleme kapsamı doğrulanamadı<br>Test kayıt yöntemi teyit edilmeli<br>Bakım ziyaret ve telefonla yürüyor<br>Siber güvenlik kanıtları (SBOM vb.) teyit edilmeli |
 | **Dış** | **Fırsatlar**<br>S Plus Connect: izleme aboneliği<br>Otomatik test kaydı, sigorta kanıtı<br>CRA'ya hazır bağlantılı ürün<br>Yerli rakiplerde örneği bulunamadı | **Tehditler**<br>Bağlantı pompayı saldırıya açabilir<br>CRA ve AB Makine Tüzüğü uyum yükü<br>Armstrong, Peerless hazır çözümler<br>Masdaf, Duyar aynı müşteriye satıyor |
 
 Güçlü yönler ürünün belgesinde ve servis ağında; zayıf yönler verinin panoda kalmasında. Fırsat bu boşluğu dolduruyor, en büyük tehdit ise bunu yanlış yapmak.
@@ -179,7 +179,7 @@ En yüksek öncelik birinci senaryo: internete açık bir kapı doğrudan hayat 
 
 ### Lab 4 · Secure Remote Access
 
-- **Mevcut:** Uzaktan erişim yok; arıza telefonla bildiriliyor. Bağlantı eklenirken yapılmaması gereken: kutuya doğrudan internetten erişim, ortak teknisyen şifresi, kayıt yok.
+- **Mevcut:** Uzaktan erişim yapısı kamuya açık kaynaklarda doğrulanamadı; firmadan teyit edilmeli. Katalogda bakım ve telefonla arıza bildirimi açıklanıyor. Bağlantı eklenirken yapılmaması gereken: kutuya doğrudan internetten erişim, ortak teknisyen şifresi, kayıt yok.
 - **Hedef:** Kutu → sadece dışarı giden şifreli bağlantı → bulut → jump server → VPN → MFA → kişisel hesap → oturum kaydı. Varsayılan kapalı.
 - **Functional safety köprüsü:** Saldırgan buluta ya da kutuya girse bile pompa etkilenmemeli, çünkü kutunun panoya yazma yolu yok.
 - **Gereksinim (çözüm değil):** "Pompayı başlatma, durdurma ve ayar değiştirme yetkisi yalnızca kilitli panoda ve basınç anahtarlarında bulunmalı; hiçbir ağ bağlantısı bu fonksiyonları etkileyememelidir. İzleme sisteminin arızası veya ele geçirilmesi pompanın otomatik çalışmasını değiştirmemelidir."
@@ -202,7 +202,7 @@ Senaryo: Saat 10:15'te servis hesabında yetkisiz erişim tespit edildi; bir bin
 2. **İlk 2 saat:** Emniyet: pano otomatikte mi, basınç normal mi, elle test yapılabiliyor mu? Kanıt: bulut kayıtları, kutu logları, VPN ve jump server kayıtları. Aynı kimlik bilgisiyle erişilebilen diğer kutuları kontrol et.
 3. **24 saat — CRA erken uyarı:** Etkilenen ürün ve sürüm, aktif istismar var mı, hangi ülkelerde kurulu.
 4. **72 saat — CRA bildirim:** Kök neden, etkilenen kutu sayısı, alınan önlem, müşterilere duyuru. Sorumlular: ürün güvenliği sorumlusu (A), OT ekibi ve servis (R).
-5. **14 gün — son rapor:** Oturum kayıtları, değişiklik kayıtları, yama kayıtları, SBOM sürümü, müşteri bildirimleri korunmuş olmalı.
+5. **Son rapor (olay türüne göre):** Oturum kayıtları, değişiklik kayıtları, yama kayıtları, SBOM sürümü, müşteri bildirimleri korunmuş olmalı.
 
 ### Lab 7 · AI Safety
 
@@ -213,6 +213,8 @@ Senaryo: Saat 10:15'te servis hesabında yetkisiz erişim tespit edildi; bir bin
 | Model yanlış sınıflandırdı (arızalı pompaya "sağlıklı" dedi) | Monitoring: model ne derse desin, panodan gelen gerçek alarm her zaman doğrudan iletilir. Periyodik servis ziyaretleri kaldırılmaz |
 | Girdi manipüle edildi (sahte sensör verisi) | Veri bütünlüğü kontrolü; tutarsız veri gelirse model devre dışı kalır ve "veri güvenilmez" uyarısı servise gider (fail-safe) |
 | Confidence düştü | Eşik altında tahmin gösterilmez; servis teknisyenine sorulur (human override), takvimli bakıma dönülür (fallback) |
+
+**CRA süre açıklaması:** Aktif istismar edilen zafiyette son rapor, düzeltici veya telafi edici önlem hazır olduktan sonra en geç 14 gün; ciddi olayda 72 saatlik bildirimin sunulmasından itibaren bir ay içindedir. Erken uyarı ve bildirim süreleri farkındalıktan itibaren işler; bu senaryonun kapsamı üretici tarafından değerlendirilir. [Avrupa Komisyonu](https://digital-strategy.ec.europa.eu/en/policies/cra-reporting).
 
 ## Firmaya sorulacaklar
 

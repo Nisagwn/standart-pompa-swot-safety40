@@ -9,6 +9,10 @@ Safety 4.0 Bootcamp (INSPECCO × Kriptarium) kapsamında, SAMİB üyesi Standart
 | [lab-foyleri/lab_foyleri_yangin_pompasi.pdf](lab-foyleri/lab_foyleri_yangin_pompasi.pdf) | 7 laboratuvar föyü + Machine Starter Pack (varlık envanteri, Evidence Pack, RACI + 90 gün), bootcamp föy formatında ("Standart Pompa Yangın Pompa Seti Sürümü") |
 | [lab-foyleri/lab_foyleri_yangin_pompasi.html](lab-foyleri/lab_foyleri_yangin_pompasi.html) | Föylerin düzenlenebilir kaynağı; Chrome ile tekrar PDF'e basılabilir |
 
+## Teslim ve doğrulama durumu
+
+Hazırlayan: **Hayrunnisa Güven — 230541066**. Ad/numara, doğrulanmamış firma bilgileri ve CRA son rapor süreleri PDF, HTML ve ilgili metinlerde düzeltilmiştir. "Taslak", eğitim çıktılarının saha/firma doğrulamasını beklediğini gösterir; çalışmanın boş bırakıldığı anlamına gelmez. Kamuya açık kaynaklarda bulunamayan bilgiler, firmada yokmuş gibi sunulmaz.
+
 ## Ekler
 
 | Dosya | İçerik |

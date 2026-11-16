@@ -93,7 +93,7 @@
 <section class="page">
   <div class="labline">Laboratuvar 1 · Standart Pompa · Yangın Pompa Seti</div>
   <div class="titlerow"><h2>Safety Architecture</h2><div class="output">Çıktı: Safety Function Map</div></div>
-  <div class="meta"><div>Ad Soyad<span>Nisa Güven</span></div><div>Grup<span></span></div><div>Tarih<span>02.11.2026</span></div></div>
+  <div class="meta"><div>Ad Soyad<span>Hayrunnisa Güven</span></div><div>Okul No<span>230541066</span></div><div>Tarih<span>02.11.2026</span></div></div>
   <div class="context"><b>Yangın pompası bağlamı:</b> Sprinkler hattında basınç düşünce basınç anahtarı kilitli kumanda panosuna sinyal verir; pano önce jokey, sonra ana elektrikli pompayı, gerekirse dizel yedek pompayı başlatır. Panonun kuru kontakları bina otomasyonuna gider ve planlanan S Plus Connect kutusu bu kontakları okuyup 4G ile buluta taşıyacak — sorular oraya gidecek.</div>
   <div class="concept"><b>Kavram:</b> Emniyet fonksiyonu, insanı koruyan fonksiyondur ve ayrı bir safety yolunda yaşar. Gerekli güvenilirliği (PLr/SIL) riskle orantılıdır — ve bu güvenilirlik, dijital bir konfigürasyona bağlıdır.</div>
   <div class="paths">
@@ -127,7 +127,7 @@
 <section class="page">
   <div class="labline">Laboratuvar 2 · Standart Pompa · Yangın Pompa Seti</div>
   <div class="titlerow"><h2>IEC 62443 Mini Workshop</h2><div class="output">Çıktı: Zone / Conduit Diagram</div></div>
-  <div class="meta"><div>Ad Soyad<span>Nisa Güven</span></div><div>Grup<span></span></div><div>Tarih<span>02.11.2026</span></div></div>
+  <div class="meta"><div>Ad Soyad<span>Hayrunnisa Güven</span></div><div>Okul No<span>230541066</span></div><div>Tarih<span>02.11.2026</span></div></div>
   <div class="concept"><b>Kavram:</b> Zone = benzer kritiklikteki cihazları bir bölgeye topla. Conduit = bölgeler arası her geçişe kontrollü bir kapı. 62443'ün maddesini ezberlemiyoruz — mantığını uyguluyoruz.</div>
   <h3>Görev A — varlıkları bölgelere ayırın</h3>
   <div class="context"><b>Varlık listesi:</b> Basınç anahtarları · elektrik pompa kumanda panosu · dizel pompa kumanda panosu + dizel kontrol ünitesi · jokey pompa panosu · haftalık test zamanlayıcısı / selenoid vana · S Plus Connect kutusu (4G modem) · bina otomasyon sistemi (BMS) · yangın alarm paneli · S Plus bulut platformu · mobil uygulama · servis teknisyeni dizüstüsü · bayi/servis hesapları</div>
@@ -169,7 +169,7 @@
 <section class="page">
   <div class="labline">Laboratuvar 3 · Standart Pompa · Yangın Pompa Seti</div>
   <div class="titlerow"><h2>Threat &amp; Risk + Risk Matrix</h2><div class="output">Çıktı: Risk Register</div></div>
-  <div class="meta"><div>Ad Soyad<span>Nisa Güven</span></div><div>Grup<span></span></div><div>Tarih<span>02.11.2026</span></div></div>
+  <div class="meta"><div>Ad Soyad<span>Hayrunnisa Güven</span></div><div>Okul No<span>230541066</span></div><div>Tarih<span>02.11.2026</span></div></div>
   <div class="concept"><b>Kavram:</b> Senaryo beş parçadır: kim → hangi kapı → ne yapar → zincir → FİZİKSEL sonuç. Skor = L × S × E (her biri 1–3). Kural: S=3 ise skor düşük olsa bile senaryo öne alınır — insana zarar görünür kalır.</div>
   <div class="context"><b>Yangın pompasının kapıları (ipucu):</b> S Plus Connect 4G modemi · bulut/mobil uygulama hesapları · servis dizüstüsü ve USB · kilitli ama anahtarı paylaşılan pano · BMS bağlantısı · kutu yazılım güncellemesi — fiziksel sonuç adayları: yangında pompanın kalkmaması, yetersiz basınç, arızanın yangına kadar gizli kalması.</div>
   <h3>Görev — üç senaryo kurun ve puanlayın</h3>
@@ -193,15 +193,15 @@
 <section class="page">
   <div class="labline">Laboratuvar 4 · Standart Pompa · Yangın Pompa Seti</div>
   <div class="titlerow"><h2>Secure Remote Access</h2><div class="output">Çıktı: Secure Architecture</div></div>
-  <div class="meta"><div>Ad Soyad<span>Nisa Güven</span></div><div>Grup<span></span></div><div>Tarih<span>02.11.2026</span></div></div>
+  <div class="meta"><div>Ad Soyad<span>Hayrunnisa Güven</span></div><div>Okul No<span>230541066</span></div><div>Tarih<span>02.11.2026</span></div></div>
   <div class="concept"><b>Kavram:</b> İki katman, ikisi de şart: erişim güvenliği (girişi zorlaştır: ara nokta, VPN, MFA, kişisel hesap, kayıt, varsayılan kapalı) + emniyet bağımsızlığı (girse bile insan korunur).</div>
   <h3>Görev A — mevcut → hedef</h3>
   <div class="twocol">
     <div class="panel cur"><div class="ph">MEVCUT (ve kaçınılacak "kolay" tasarım)</div>
       <ul>
-        <li>Bugün: uzaktan erişim yok; arıza telefonla (444 1 477) bildiriliyor, bakım yılda 3–4 ziyaret.</li>
-        <li>Kolay ama yanlış bağlantı: 4G modem internete açık port → teknisyenlerin ortak şifresi → kayıt yok → kutu panoya röle çıkışıyla bağlı ("uzaktan reset" özelliği).</li>
-        <li>Sonuç: tek sızan şifre, filodaki tüm yangın pompalarına uzaktan dokunabilir.</li>
+        <li>Mevcut uzaktan erişim yapısı kamuya açık kaynaklarda doğrulanamadı; firma teyidi gerekir.</li>
+        <li>Varsayımsal yanlış tasarım: açık 4G portu, ortak şifre ve kayıtsız erişim; kutudan panoya uzaktan reset çıkışı verilmesi.</li>
+        <li>Böyle bir yazma yolu varsa, sızan hesap pompaların emniyet fonksiyonuna müdahale edebilir.</li>
       </ul>
     </div>
     <div class="panel tgt"><div class="ph">HEDEF (beş ilkeyle yeniden tasarlayın)</div>
@@ -229,7 +229,7 @@
 <section class="page">
   <div class="labline">Laboratuvar 5 · Standart Pompa · Yangın Pompa Seti</div>
   <div class="titlerow"><h2>SBOM / CVE / Patch</h2><div class="output">Çıktı: Vulnerability Decision</div></div>
-  <div class="meta"><div>Ad Soyad<span>Nisa Güven</span></div><div>Grup<span></span></div><div>Tarih<span>02.11.2026</span></div></div>
+  <div class="meta"><div>Ad Soyad<span>Hayrunnisa Güven</span></div><div>Okul No<span>230541066</span></div><div>Tarih<span>02.11.2026</span></div></div>
   <div class="concept"><b>Kavram:</b> SBOM = yazılım malzeme listesi · CVE = açığın kayıt no'su · CVSS = ciddiyet (0–10). Bir CVE sizi etkiler mi? Üç şart: bileşen var, sürüm etkileniyor, açık ulaşılabilir.</div>
   <h3>Verilen zafiyet kaydı</h3>
   <table class="vuln">
@@ -258,9 +258,9 @@
 <section class="page">
   <div class="labline">Laboratuvar 6 · Standart Pompa · Yangın Pompa Seti</div>
   <div class="titlerow"><h2>CRA Incident Simulation</h2><div class="output">Çıktı: Incident Workflow</div></div>
-  <div class="meta"><div>Ad Soyad<span>Nisa Güven</span></div><div>Grup<span></span></div><div>Tarih<span>02.11.2026</span></div></div>
+  <div class="meta"><div>Ad Soyad<span>Hayrunnisa Güven</span></div><div>Okul No<span>230541066</span></div><div>Tarih<span>02.11.2026</span></div></div>
   <div class="context"><b>Senaryo:</b> Saat 10:15. Bir bayi teknisyeninin S Plus servis hesabına gece 03:00'te tanınmayan bir konumdan girilmiş. Bir hastanenin yangın pompa odasındaki izleme ayarları ve bildirim alıcıları değişmiş olabilir; pano ayarlarının etkilenip etkilenmediği henüz doğrulanmadı. Pompalar çalışır durumda. Ürün güvenliği nöbetçisi sizsiniz.</div>
-  <div class="concept"><b>Kavram:</b> Bir olayda en değerli iki şey zaman ve kanıttır. CRA'nın 24s / 72s / 14 gün yükümlülükleri, iyi bir müdahale akışının doğal kilometre taşlarıdır — ezber değil.</div>
+  <div class="concept"><b>Kavram:</b> Kapsama giren olay/zafiyette farkındalıktan itibaren 24 saatte erken uyarı, 72 saatte bildirim. Son rapor süresi olay türüne bağlıdır; emniyet ve kanıt koruma müdahalenin öncelikleridir.</div>
   <h3>Görev — zaman çizgisini doldurun</h3>
   <p class="q"><span class="n">1</span>10:15 — ilk 15 dk: Kimi ararsınız? İlk üç eyleminiz?</p>
   <p class="a">Ararım: hastanenin teknik müdürü / bina sorumlusu, en yakın Standart Pompa servis noktası, ürün güvenliği sorumlusu (A). Eylemler: (1) Bina sorumlusundan pano seçicilerinin OTOMATİK'te ve basıncın normal olduğunu yerinde teyit etmesini iste; (2) ele geçen hesabı askıya al ve aktif oturumlarını sonlandır (silme!); (3) bulut, jump server ve VPN kayıtlarını dondur/kopyala. Pompayı ve kutuyu resetleme.</p>
@@ -270,10 +270,11 @@
   <p class="a">Etkilenen ürün ve sürüm (S Plus Connect + firmware), aktif istismar şüphesi olup olmadığı, olayın kötü niyetli olduğuna dair ilk değerlendirme, ürünün kurulu olduğu AB üyesi ülkeler ve etkilenen kutu sayısı tahmini, alınan ilk önlemler.</p>
   <p class="q"><span class="n">4</span>72 saat — CRA bildirim: Kök neden, etki, önlem — kim ne yapıyor?</p>
   <p class="a">Kök neden (ör. oltalama ile çalınan kimlik + MFA atlatma / açık), etki (kaç kutu, hangi ayarlar, emniyet yolunun etkilenmediği kanıtı), düzeltici önlem (MFA politikası, oturum süresi, alarm kuralı). RACI: ürün güvenliği sorumlusu <b>A</b>; OT/ürün ekibi ve servis <b>R</b>; IT ve hukuk <b>C</b>; etkilenen bina sahipleri ve bayiler <b>I</b>.</p>
-  <p class="q"><span class="n">5</span>14 gün — son rapor: Hangi loglar/kayıtlar korunmuş olmalı?</p>
+  <p class="q"><span class="n">5</span>Son rapor (olay türüne göre): Hangi loglar/kayıtlar korunmuş olmalı?</p>
   <p class="a">Jump server tam oturum kayıtları, VPN/MFA giriş logları, bulut denetim logları, kutu olay logları ve firmware sürümleri, saha kontrol tutanağı ve test sonuçları, değişiklik kayıtları (EP 14), yama kayıtları (EP 11), SBOM sürümü (EP 09), müşteri ve otorite yazışmaları.</p>
   <p class="rule">En sık hata: "Resetleyip devam edelim" — o düğme, kanıtı sonsuza dek siler. Önce emniyet, hemen sonra kanıt.</p>
   <p class="ep">Bu föyün çıktısı <b>Incident Workflow</b> → Evidence Pack <b>EP 13 Incident Response</b> başlığına oturur.</p>
+  <p class="note"><b>CRA süre notu:</b> Aktif istismar edilen zafiyette son rapor, düzeltici veya telafi edici önlem hazır olduktan sonra en geç 14 gün; ciddi olayda 72 saatlik bildirimin sunulmasından itibaren bir ay içindedir. Bu senaryonun bildirim kapsamı ve olay türü üretici tarafından değerlendirilir. <a href="https://digital-strategy.ec.europa.eu/en/policies/cra-reporting">Kaynak: Avrupa Komisyonu</a>.</p>
   <div class="footer">SAFETY 4.0 BOOTCAMP · Standart Pompa Yangın Pompa Seti Sürümü · Bu bir eğitim çıktısıdır, resmî denetim değildir.</div>
 </section>
 
@@ -281,7 +282,7 @@
 <section class="page">
   <div class="labline">Laboratuvar 7 · Standart Pompa · Yangın Pompa Seti</div>
   <div class="titlerow"><h2>AI Safety Challenge</h2><div class="output">Çıktı: AI Fail-Safe Decision</div></div>
-  <div class="meta"><div>Ad Soyad<span>Nisa Güven</span></div><div>Grup<span></span></div><div>Tarih<span>02.11.2026</span></div></div>
+  <div class="meta"><div>Ad Soyad<span>Hayrunnisa Güven</span></div><div>Okul No<span>230541066</span></div><div>Tarih<span>02.11.2026</span></div></div>
   <div class="concept"><b>Kavram — Prediction ≠ Safety:</b> Yapay zekâ bir karar üretir; güvenliği garanti eden mimari YZ'nin dışında tanımlanmalıdır. Araçlar: fail-safe · human override · monitoring · confidence threshold · fallback.</div>
   <div class="context"><b>Senaryo:</b> S Plus Connect platformuna YZ'li arıza tahmini eklenmesi planlanıyor — proje aşaması değerlendirmesi yapıyorsunuz. Pano sinyalleri + akü/şarj + start denemeleri + çalışma süreleri → <b>YZ Modeli</b> → "Sağlıklı / Bakım gerekli" → servis iş emri önceliği. Model pompayı asla kontrol etmez.</div>
   <h3>Görev — üç başarısızlıkta güvenli davranış</h3>
@@ -306,7 +307,7 @@
 <section class="page">
   <div class="labline">MACHINE STARTER PACK · Standart Pompa · Yangın Pompa Seti</div>
   <div class="titlerow"><h2>Varlık Envanteri</h2><div class="output">Çıktı: EP 01 Asset Inventory</div></div>
-  <div class="meta"><div>Ad Soyad<span>Nisa Güven</span></div><div>Grup<span></span></div><div>Tarih<span>03.11.2026</span></div></div>
+  <div class="meta"><div>Ad Soyad<span>Hayrunnisa Güven</span></div><div>Okul No<span>230541066</span></div><div>Tarih<span>03.11.2026</span></div></div>
   <div class="concept"><b>Kavram:</b> "Görmediğin kapıyı kilitleyemezsin." Korumanın ilk adımı sayımdır — ve sayım hafızayla değil, kategoriyle yapılır. Her kategoride üç kez "başka?" diye sorun.</div>
   <div class="context"><b>Sonuç:</b> "Pompa, pano, motor" diye başlayan liste, sistematik sayım sonrası <b>27 varlık + 6 dış bağlantıya</b> çıktı; ayrıca 7 hesap ve 6 kritik veri akışı var. 9 varlık emniyet yolunun parçası (Z1).</div>
   <table>
@@ -329,24 +330,24 @@
   <div class="titlerow"><h2>Evidence Pack — 15 Başlık</h2><div class="output">Durum: Yok / Taslak / Var / Doğrulanmış</div></div>
   <div class="concept"><b>"Yarın denetçi geldi — masaya hangi dosyaları koyacaksınız?"</b> Kanıt merdiveni: Beyan → Prosedür → Kayıt → Doğrulanmış kayıt. Hedef: her başlıkta bir basamak yukarı.</div>
   <table>
-    <tr><th>EP</th><th>Başlık</th><th>Bugün (tahmin)</th><th>Föylerden sonra</th><th>Kaynak</th><th>Sıradaki adım</th></tr>
-    <tr><td>01</td><td>Asset Inventory</td><td>Yok</td><td class="ans">Taslak</td><td>Starter Pack s.1</td><td class="ans">Pano içi elektronik ve sürümler</td></tr>
-    <tr><td>02</td><td>Network Architecture</td><td>Yok</td><td class="ans">Taslak</td><td>Lab 4</td><td class="ans">Kablolama şeması</td></tr>
-    <tr><td>03</td><td>Safety Functions</td><td>Var</td><td class="ans">Taslak (güncel)</td><td>Lab 1, 7</td><td class="ans">Siber bağımlılıkları ekle</td></tr>
-    <tr><td>04</td><td>Cyber Risk Assessment</td><td>Yok</td><td class="ans">Taslak</td><td>Lab 3</td><td class="ans">Puanları kalibre et</td></tr>
-    <tr><td>05</td><td>Zone &amp; Conduit</td><td>Yok</td><td class="ans">Taslak</td><td>Lab 2</td><td class="ans">Pilotta doğrula</td></tr>
-    <tr><td>06</td><td>Remote Access Procedure</td><td>Yok</td><td class="ans">Taslak</td><td>Lab 2B, 4</td><td class="ans">Yazılı prosedür</td></tr>
-    <tr><td>07</td><td>User/Role Matrix</td><td>Yok</td><td class="ans">Taslak</td><td>Envanter</td><td class="ans">İzin tablosu</td></tr>
-    <tr><td>08</td><td>Software/Firmware Inv.</td><td>Yok</td><td class="ans">Yok</td><td>—</td><td class="ans">Sürümleri topla</td></tr>
-    <tr><td>09</td><td>SBOM</td><td>Yok</td><td class="ans">Yok (şablon)</td><td>Lab 5</td><td class="ans">Otomatik SBOM üretimi</td></tr>
-    <tr><td>10</td><td>Vulnerability Records</td><td>Yok</td><td class="ans">Taslak</td><td>Lab 5</td><td class="ans">Açık bildirim politikası</td></tr>
-    <tr><td>11</td><td>Patch/Update Records</td><td>Yok</td><td class="ans">Yok</td><td>Lab 5</td><td class="ans">İmzalı güncelleme</td></tr>
-    <tr><td>12</td><td>Backup &amp; Restore</td><td>Yok</td><td class="ans">Yok</td><td>—</td><td class="ans">Pano ayar yedeği</td></tr>
-    <tr><td>13</td><td>Incident Response</td><td>Yok</td><td class="ans">Taslak</td><td>Lab 6</td><td class="ans">Tatbikat</td></tr>
-    <tr><td>14</td><td>Change Management</td><td>Yok</td><td class="ans">Yok</td><td>—</td><td class="ans">Ayar değişikliği formu</td></tr>
-    <tr><td>15</td><td>Verification/Test</td><td>Var (NFPA 20)</td><td class="ans">Var</td><td>Katalog</td><td class="ans">Sızma testi ekle</td></tr>
+    <tr><th>EP</th><th>Başlık</th><th>Firma teyidi</th><th>Föylerden sonra</th><th>Kaynak</th><th>Sıradaki adım</th></tr>
+    <tr><td>01</td><td>Asset Inventory</td><td>Teyit gerekli</td><td class="ans">Taslak</td><td>Starter Pack s.1</td><td class="ans">Pano içi elektronik ve sürümler</td></tr>
+    <tr><td>02</td><td>Network Architecture</td><td>Teyit gerekli</td><td class="ans">Taslak</td><td>Lab 4</td><td class="ans">Kablolama şeması</td></tr>
+    <tr><td>03</td><td>Safety Functions</td><td>Teyit gerekli</td><td class="ans">Taslak (güncel)</td><td>Lab 1, 7</td><td class="ans">Siber bağımlılıkları ekle</td></tr>
+    <tr><td>04</td><td>Cyber Risk Assessment</td><td>Teyit gerekli</td><td class="ans">Taslak</td><td>Lab 3</td><td class="ans">Puanları kalibre et</td></tr>
+    <tr><td>05</td><td>Zone &amp; Conduit</td><td>Teyit gerekli</td><td class="ans">Taslak</td><td>Lab 2</td><td class="ans">Pilotta doğrula</td></tr>
+    <tr><td>06</td><td>Remote Access Procedure</td><td>Teyit gerekli</td><td class="ans">Taslak</td><td>Lab 2B, 4</td><td class="ans">Yazılı prosedür</td></tr>
+    <tr><td>07</td><td>User/Role Matrix</td><td>Teyit gerekli</td><td class="ans">Taslak</td><td>Envanter</td><td class="ans">İzin tablosu</td></tr>
+    <tr><td>08</td><td>Software/Firmware Inv.</td><td>Teyit gerekli</td><td class="ans">Üretilmedi*</td><td>—</td><td class="ans">Sürümleri topla</td></tr>
+    <tr><td>09</td><td>SBOM</td><td>Teyit gerekli</td><td class="ans">Üretilmedi*</td><td>Lab 5</td><td class="ans">Otomatik SBOM üretimi</td></tr>
+    <tr><td>10</td><td>Vulnerability Records</td><td>Teyit gerekli</td><td class="ans">Taslak</td><td>Lab 5</td><td class="ans">Açık bildirim politikası</td></tr>
+    <tr><td>11</td><td>Patch/Update Records</td><td>Teyit gerekli</td><td class="ans">Üretilmedi*</td><td>Lab 5</td><td class="ans">İmzalı güncelleme</td></tr>
+    <tr><td>12</td><td>Backup &amp; Restore</td><td>Teyit gerekli</td><td class="ans">Üretilmedi*</td><td>—</td><td class="ans">Pano ayar yedeği</td></tr>
+    <tr><td>13</td><td>Incident Response</td><td>Teyit gerekli</td><td class="ans">Taslak</td><td>Lab 6</td><td class="ans">Tatbikat</td></tr>
+    <tr><td>14</td><td>Change Management</td><td>Teyit gerekli</td><td class="ans">Üretilmedi*</td><td>—</td><td class="ans">Ayar değişikliği formu</td></tr>
+    <tr><td>15</td><td>Verification/Test</td><td>Teyit gerekli</td><td class="ans">Belge gerekli</td><td>Katalog</td><td class="ans">Sızma testi ekle</td></tr>
   </table>
-  <p class="a"><b>Özet:</b> Bugün 2 başlık "Var"; föylerle 9 başlık "Taslak"a çıktı; 5 başlık (08, 09, 11, 12, 14) ürün henüz olmadığı için "Yok".</p>
+  <p class="a"><b>Özet:</b> 9 taslak hazırlandı; 5 çıktı bu çalışmada üretilmedi (*firma için yokluk iddiası değildir). Firma kayıtları ve test kanıtları kamuya açık kaynaklarda doğrulanamadı; doğrudan teyit gerekir.</p>
   <div class="footer">SAFETY 4.0 BOOTCAMP · Standart Pompa Yangın Pompa Seti Sürümü · Bu bir eğitim çıktısıdır, resmî denetim değildir.</div>
 </section>
 
