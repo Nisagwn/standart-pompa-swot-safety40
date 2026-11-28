@@ -2,6 +2,8 @@
 
 Safety 4.0 Bootcamp (INSPECCO × Kriptarium) kapsamında, SAMİB üyesi Standart Pompa'nın NFPA 20'ye uygun yangın pompa seti için hazırlanan iş fırsatı (SWOT) analizi ve 7 laboratuvar föyünün taslak cevapları.
 
+[Tanıtım videosunu izle veya indir (MP4, 3 dk 2 sn)](video/standart-pompa-safety-4-0.mp4). Türkçe seslendirmeli ve altyazılı video, yangın pompa setinin çalışma prensibini, S Plus Connect önerisini, 90 günlük yol haritasını ve pilot planını anlatıyor.
+
 | Dosya | İçerik |
 | --- | --- |
 | [analiz.md](analiz.md) | Yönetici özeti, firma ve makine, SWOT, TOWS stratejileri, Lab 1–7 taslak cevapları, firmaya sorulacaklar, kaynaklar |
